@@ -47,6 +47,13 @@ export const metadata: Metadata = {
     images: ["/og.png"],
   },
   robots: { index: true, follow: true },
+  other: {
+    // Legacy local-SEO geo tags; harmless and occasionally still read by directories.
+    "geo.region": "IN-KA",
+    "geo.placename": "Davangere",
+    "geo.position": `${site.geo.lat};${site.geo.lng}`,
+    ICBM: `${site.geo.lat}, ${site.geo.lng}`,
+  },
 };
 
 export const viewport: Viewport = {

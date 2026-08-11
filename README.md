@@ -25,7 +25,7 @@ Everything factual lives in one file: `src/lib/site.ts`.
 Still pending there:
 
 - `hours` — the Maps listing only showed "Closes 8 pm", so weekly hours are empty. Fill the array (an example format is in the comment) and the Location section and schema.org data both pick it up.
-- `whatsapp` — currently assumes the shop number `087221 13803` is on WhatsApp. If a different number runs WhatsApp, change it (digits only, with country code).
+- `whatsapp` — set to the owner-provided mobile `63618 00647`. If a different number runs WhatsApp, change it (digits only, with country code).
 - `reviews` — add real quotes from the Google listing to show featured review cards. The 4.6 rating and 62-review count are already wired in.
 - `socials` — add Instagram/Facebook URLs if those profiles belong to the shop.
 - `siteUrl` — update if you attach a custom domain.

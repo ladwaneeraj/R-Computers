@@ -47,10 +47,10 @@ export const site = {
   streetAddress: "3437/3, College Rd, beside Rayalee Sarovar Hotel, MCC B Block, Kuvempu Nagar",
   postalCode: "577004",
 
-  /** From the Google Maps listing (087221 13803). */
-  phone: "+91 87221 13803",
-  /** CONFIRM — assumes the shop phone number is also on WhatsApp. Digits only for wa.me links. */
-  whatsapp: "918722113803",
+  /** Provided by the owner. */
+  phone: "+91 63618 00647",
+  /** Same number for WhatsApp. Digits only for wa.me links. */
+  whatsapp: "916361800647",
 
   /**
    * PLACEHOLDER — the listing shows "Closes 8 pm" but not weekly days/opening
