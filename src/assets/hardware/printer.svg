@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="460" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="pr-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3340"/><stop offset=".5" stop-color="#181e28"/><stop offset="1" stop-color="#0e1219"/>
+    </linearGradient>
+    <linearGradient id="pr-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39414f"/><stop offset="1" stop-color="#20262f"/>
+    </linearGradient>
+    <linearGradient id="pr-paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f6fa"/><stop offset="1" stop-color="#c9d0da"/>
+    </linearGradient>
+  </defs>
+
+  <!-- top scanner lid -->
+  <rect x="110" y="196" width="420" height="44" rx="12" fill="url(#pr-top)" stroke="rgba(255,255,255,.12)"/>
+  <rect x="150" y="212" width="340" height="10" rx="5" fill="#0a0d13"/>
+
+  <!-- body -->
+  <rect x="80" y="238" width="480" height="150" rx="18" fill="url(#pr-body)" stroke="rgba(255,255,255,.12)"/>
+  <rect x="80" y="238" width="480" height="8" rx="4" fill="rgba(255,255,255,.06)"/>
+
+  <!-- control panel -->
+  <rect x="104" y="262" width="140" height="66" rx="10" fill="#0b0e14" stroke="rgba(255,255,255,.12)"/>
+  <rect x="116" y="274" width="76" height="42" rx="6" fill="#0e1a26" stroke="rgba(63,216,255,.35)"/>
+  <path d="M124 300 L140 288 L154 296 L170 284" stroke="rgba(63,216,255,.6)" stroke-width="2" fill="none"/>
+  <circle cx="214" cy="282" r="7" fill="#0e1520" stroke="rgba(63,216,255,.6)"/>
+  <circle cx="214" cy="306" r="7" fill="#0e1520" stroke="rgba(255,255,255,.25)"/>
+
+  <!-- output slot glow -->
+  <rect x="270" y="268" width="220" height="6" rx="3" fill="rgba(63,216,255,.45)"/>
+  <text x="470" y="300" font-family="monospace" font-size="14" letter-spacing="3" fill="#77808d" text-anchor="middle">R&#8226;PRINT</text>
+
+  <!-- tray -->
+  <rect x="130" y="388" width="380" height="26" rx="8" fill="#0b0e14" stroke="rgba(255,255,255,.1)"/>
+  <rect x="160" y="414" width="320" height="18" rx="6" fill="#080a0f"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" fill="none">
+  <defs>
+    <linearGradient id="d-screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1a2a"/><stop offset=".6" stop-color="#081019"/><stop offset="1" stop-color="#05070b"/>
+    </linearGradient>
+    <linearGradient id="d-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39414f"/><stop offset="1" stop-color="#161b24"/>
+    </linearGradient>
+    <linearGradient id="d-body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#191f29"/><stop offset="1" stop-color="#0b0e14"/>
+    </linearGradient>
+    <pattern id="d-mesh" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.7" fill="#232a36"/>
+    </pattern>
+  </defs>
+
+  <!-- monitor -->
+  <rect x="40" y="30" width="500" height="310" rx="14" fill="#12161e" stroke="rgba(255,255,255,.14)"/>
+  <rect x="52" y="42" width="476" height="286" rx="8" fill="url(#d-screen)"/>
+  <g>
+    <path d="M80 300 L170 240 L250 268 L340 210 L430 240 L510 190" stroke="rgba(63,216,255,.4)" stroke-width="2.5" fill="none"/>
+    <rect x="80" y="70" width="180" height="8" rx="4" fill="rgba(255,255,255,.14)"/>
+    <rect x="80" y="90" width="120" height="6" rx="3" fill="rgba(63,216,255,.4)"/>
+    <text x="500" y="80" font-family="monospace" font-size="22" fill="#3fd8ff" text-anchor="end" opacity=".8">R</text>
+  </g>
+  <!-- stand -->
+  <path d="M250 340 H330 L340 400 H240 Z" fill="url(#d-metal)"/>
+  <rect x="190" y="400" width="200" height="16" rx="8" fill="url(#d-metal)" stroke="rgba(255,255,255,.1)"/>
+
+  <!-- tower -->
+  <rect x="580" y="80" width="150" height="380" rx="16" fill="url(#d-body)" stroke="rgba(255,255,255,.12)"/>
+  <rect x="592" y="96" width="30" height="348" rx="8" fill="#0a0d13"/>
+  <rect x="592" y="96" width="30" height="348" rx="8" fill="url(#d-mesh)"/>
+  <rect x="596" y="100" width="3" height="340" rx="1.5" fill="rgba(63,216,255,.7)"/>
+  <rect x="636" y="96" width="82" height="348" rx="10" fill="rgba(63,216,255,.04)" stroke="rgba(255,255,255,.1)"/>
+  <circle cx="676" cy="180" r="26" fill="#0d1119" stroke="rgba(63,216,255,.3)"/>
+  <circle cx="676" cy="250" r="26" fill="#0d1119" stroke="rgba(63,216,255,.3)"/>
+  <text x="676" y="420" font-family="monospace" font-size="11" letter-spacing="2" fill="#77808d" text-anchor="middle">R&#8226;VOLT</text>
+
+  <!-- keyboard -->
+  <path d="M120 452 H480 L500 496 H100 Z" fill="#12161e" stroke="rgba(255,255,255,.1)"/>
+  <path d="M140 462 H460 L470 486 H130 Z" fill="#0a0d13"/>
+</svg>

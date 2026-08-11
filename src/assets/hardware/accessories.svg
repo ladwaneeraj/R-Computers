@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" fill="none">
+  <defs>
+    <linearGradient id="a-deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232a36"/><stop offset="1" stop-color="#10141c"/>
+    </linearGradient>
+    <linearGradient id="a-mouse" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f3744"/><stop offset="1" stop-color="#12161e"/>
+    </linearGradient>
+    <pattern id="a-keys" width="54" height="52" patternUnits="userSpaceOnUse">
+      <rect x="4" y="4" width="46" height="44" rx="8" fill="#0d1119" stroke="rgba(255,255,255,.08)"/>
+    </pattern>
+  </defs>
+
+  <!-- keyboard -->
+  <g transform="rotate(-3 260 240)">
+    <rect x="40" y="120" width="460" height="230" rx="20" fill="url(#a-deck)" stroke="rgba(255,255,255,.12)"/>
+    <rect x="40" y="120" width="460" height="8" rx="4" fill="rgba(63,216,255,.35)"/>
+    <rect x="60" y="146" width="420" height="160" rx="10" fill="url(#a-keys)"/>
+    <rect x="114" y="302" width="250" height="30" rx="8" fill="#0d1119" stroke="rgba(255,255,255,.08)"/>
+    <text x="470" y="336" font-family="monospace" font-size="12" letter-spacing="2" fill="#77808d" text-anchor="end">R&#8226;KEYS&#160;PRO</text>
+  </g>
+
+  <!-- mouse -->
+  <g transform="rotate(8 600 240)">
+    <path d="M560 140 Q660 130 668 240 Q674 330 600 344 Q526 330 532 240 Q540 150 560 140 Z"
+          fill="url(#a-mouse)" stroke="rgba(255,255,255,.14)"/>
+    <path d="M600 146 V230" stroke="rgba(255,255,255,.15)" stroke-width="2"/>
+    <rect x="592" y="170" width="16" height="34" rx="8" fill="#0a0d13" stroke="rgba(63,216,255,.5)"/>
+    <path d="M556 320 Q600 338 644 320" stroke="rgba(63,216,255,.45)" stroke-width="3" fill="none"/>
+  </g>
+
+  <ellipse cx="360" cy="382" rx="300" ry="12" fill="rgba(0,0,0,.4)"/>
+</svg>
